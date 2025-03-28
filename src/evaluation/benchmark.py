@@ -11,7 +11,7 @@ from config.settings import get_settings
 
 settings = get_settings()
 
-TOP_K_VALUES = [3, 5]
+TOP_K_VALUES = [3, 5, 10]
 PROMPT_CONFIGS = ["zero_shot", "rag_basic", "rag_detailed"]
 
 
