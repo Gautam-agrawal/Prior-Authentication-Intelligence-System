@@ -40,17 +40,17 @@ Patient Clinical Note:
 {clinical_note}
 
 Instructions:
-1. Review the reference cases to understand precedent patterns
-2. Identify key clinical indicators in the patient note
-3. Compare with reference case outcomes
-4. Apply standard prior authorization criteria
+1. Review the reference cases to identify precedent patterns and outcome drivers
+2. Extract key clinical indicators from the patient note (diagnosis, severity, prior treatments, functional impact)
+3. Map the patient's presentation to the most similar reference case outcomes
+4. Apply CMS and standard payer criteria for medical necessity
 
-Classify this request as one of:
-- approved: documented medical necessity with supporting clinical evidence
-- denied: lacks medical necessity justification or does not meet payer criteria
-- needs_more_info: insufficient documentation to make a determination
+Classify this request as exactly one of:
+- approved: clear medical necessity with objective clinical evidence matching approval precedents
+- denied: lacks sufficient medical necessity justification, criteria unmet, or conservative alternatives not exhausted
+- needs_more_info: clinical picture is incomplete or ambiguous — specify what additional documentation is required
 
-Provide your classification followed by specific reasoning referencing relevant clinical details.
+Output your classification label first, then provide reasoning that explicitly references specific clinical details from the note.
 
 Classification:"""
 
